@@ -1003,6 +1003,14 @@ class: full-width
       <p>Saturn 7/19/2025</p>
     </div>
   </div>
+  <div>
+    <div class="polaroid">
+      <a class="drawing-link" href="/assets/images/photos/saturn-20260814.webp" target="_blank" rel="noopener">
+        <img class="polaroid-image" src="/assets/images/photos/saturn-20260814.webp" />
+      </a>
+      <p>Saturn 8/14/2026</p>
+    </div>
+  </div>
 </div>
 
 <p class="text-center">
