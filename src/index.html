@@ -5,14 +5,11 @@
 
         <div class="posts">
             {{#collections.projects.items}}
-            <div class="post">
-                <a href="{{ url }}">
-                    <div class="polaroid">
-                        <img class="polaroid-image" src="{{ image }}"/>
-                        <p>{{ title }}</p>
-                    </div>
-                </a>
-            </div>
+            <a class="postcard" href="{{ url }}">
+                <img class="postcard-image" src="{{ image }}" alt="" />
+                <div class="postcard-stripe"></div>
+                <p class="postcard-title">{{ title }}</p>
+            </a>
             {{/collections.projects.items}}
 
         </div>
