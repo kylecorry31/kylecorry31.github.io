@@ -1,7 +1,12 @@
 {{{includes.header}}}
-<div class="container container-sm">
-    <h2>{{ item.title }}</h2>
-    <p class="text-center">{{ item.date }}</p>
-    {{{ item.content }}}
-</div>
+<article class="wrap sheet-wrap">
+    <div class="sheet">
+        <h1 class="page-title">{{ item.title }}</h1>
+        <p class="page-date muted">{{ item.date }}</p>
+        <div class="prose">
+            {{{ item.content }}}
+        </div>
+        <div class="sheet-foot" aria-hidden="true"></div>
+    </div>
+</article>
 {{{includes.footer}}}

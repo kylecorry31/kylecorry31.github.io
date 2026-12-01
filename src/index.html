@@ -1,18 +1,13 @@
 {{{includes.header}}}
-<section id="posts">
-    <div class="container">
-        <h2 class="mb-2">Projects</h2>
-
-        <div class="posts">
-            {{#collections.projects.items}}
-            <a class="postcard" href="{{ url }}">
-                <img class="postcard-image" src="{{ image }}" alt="" />
-                <div class="postcard-stripe"></div>
-                <p class="postcard-title">{{ title }}</p>
-            </a>
-            {{/collections.projects.items}}
-
-        </div>
+<section class="wrap board">
+    <h1 class="page-title board-title">Projects</h1>
+    <div class="posts">
+        {{#collections.projects.items}}
+        <a class="postcard" href="{{ url }}">
+            <img class="postcard-image" src="{{ image }}" alt="" />
+            <p class="postcard-title">{{ title }}</p>
+        </a>
+        {{/collections.projects.items}}
     </div>
 </section>
 {{{ includes.footer }}}

@@ -1,2 +1,28 @@
-</body>
+    </main>
+    <footer class="site-footer" data-wood="-150" aria-hidden="true"></footer>
+    <script>
+      // Tape the photos in an article to the page like prints
+      document.querySelectorAll(".prose img").forEach(function (img) {
+        if (img.closest("a, .drawing, .polaroid")) return;
+        var wrap = document.createElement("span");
+        wrap.className = "taped";
+        img.parentNode.insertBefore(wrap, img);
+        wrap.appendChild(img);
+      });
+    </script>
+    <script>
+      // The painted footer continues the wood boards behind it, so it is told how far down the page it starts
+      (function () {
+        function alignWood() {
+          document.querySelectorAll("[data-wood]").forEach(function (el) {
+            var top = el.getBoundingClientRect().top + window.scrollY + Number(el.dataset.wood || 0);
+            el.style.setProperty("--wood-y", top + "px");
+          });
+        }
+        alignWood();
+        window.addEventListener("load", alignWood);
+        new ResizeObserver(alignWood).observe(document.body);
+      })();
+    </script>
+  </body>
 </html>

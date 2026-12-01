@@ -1,22 +1,16 @@
 {{{includes.header}}}
-
-<section id="posts">
-    <div class="container">
-        <h2 class="mb-2">Recipes</h2>
-        <div class="recipes">
-            {{#collections.recipes.categories}}
-            <h3 class="recipe-category">{{ name }}</h3>
+<section class="wrap sheet-wrap">
+    <div class="sheet">
+        <h1 class="page-title">Recipes</h1>
+        {{#collections.recipes.categories}}
+        <h3 class="contents-label">{{ name }}</h3>
+        <ul class="contents">
             {{#items}}
-            <a href="{{ url }}" class="hidden-link">
-                <div class="recipe">
-                    <p class="m-0">
-                        {{ title }}
-                    </p>
-                </div>
-            </a>
+            <li><a href="{{ url }}">{{ title }}</a></li>
             {{/items}}
-            {{/collections.recipes.categories}}
-        </div>
+        </ul>
+        {{/collections.recipes.categories}}
+        <div class="sheet-foot" aria-hidden="true"></div>
     </div>
 </section>
 {{{includes.footer}}}

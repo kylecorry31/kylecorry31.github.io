@@ -1,20 +1,21 @@
 {{{includes.header}}}
-
-<section id="posts">
-    <div class="container">
-        <h2 class="mb-2">Research</h2>
-        <div class="recipes">
+<section class="wrap sheet-wrap">
+    <div class="sheet">
+        <h1 class="page-title">Research</h1>
+        <ul class="entries">
             {{#collections.research.items}}
             {{^draft}}
-            <a href="{{ url }}" class="hidden-link">
-                <div class="recipe">
-                    <h3>{{ title }}&nbsp;&nbsp;&nbsp;&nbsp;<small>{{ date }}</small></h3>
-                    <p>{{ summary }}</p>
-                </div>
-            </a>
+            <li>
+                <a href="{{ url }}">
+                    <span class="entry-title">{{ title }}</span>
+                    <time>{{ date }}</time>
+                </a>
+                <p>{{ summary }}</p>
+            </li>
             {{/draft}}
             {{/collections.research.items}}
-        </div>
+        </ul>
+        <div class="sheet-foot" aria-hidden="true"></div>
     </div>
 </section>
 {{{includes.footer}}}

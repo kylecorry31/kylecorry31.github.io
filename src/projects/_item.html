@@ -1,8 +1,11 @@
 {{{includes.header}}}
-<div class="container container-sm {{ item.class }}">
-    <h2>{{ item.title }}</h2>
-    <br />
-
-    {{{ item.content }}}
-</div>
+<article class="wrap sheet-wrap">
+    <div class="sheet {{ item.class }}">
+        <h1 class="page-title">{{ item.title }}</h1>
+        <div class="prose">
+            {{{ item.content }}}
+        </div>
+        <div class="sheet-foot" aria-hidden="true"></div>
+    </div>
+</article>
 {{{includes.footer}}}
